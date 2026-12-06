@@ -46,8 +46,32 @@ function syncEnvToken(): void {
 
 
 
-// Helper to parse JSON body from incoming request
+// Helper to parse JSON body from incoming request (supports Vercel pre-parsed req.body and raw streams)
 async function parseJsonBody<T>(req: IncomingMessage): Promise<T> {
+  const preParsed = (req as IncomingMessage & { body?: unknown }).body;
+  if (preParsed !== undefined) {
+    if (typeof preParsed === "string") {
+      if (!preParsed.trim()) return {} as T;
+      try {
+        return JSON.parse(preParsed) as T;
+      } catch {
+        throw new Error("Malformed JSON payload");
+      }
+    }
+    if (Buffer.isBuffer(preParsed)) {
+      const str = preParsed.toString("utf-8");
+      if (!str.trim()) return {} as T;
+      try {
+        return JSON.parse(str) as T;
+      } catch {
+        throw new Error("Malformed JSON payload");
+      }
+    }
+    if (typeof preParsed === "object" && preParsed !== null) {
+      return preParsed as T;
+    }
+  }
+
   return new Promise((resolve, reject) => {
     let data = "";
     req.on("data", (chunk) => {

@@ -117,3 +117,22 @@ test("Vercel Gateway: Unknown endpoint returns 404", async () => {
   assert.equal(result.status, 404);
   assert.equal(result.body.error, "Endpoint not found");
 });
+
+test("Vercel Gateway: POST /v1/verify handles pre-parsed req.body without stream events", async () => {
+  const { req, res, getResult } = createMockReqRes({
+    method: "POST",
+    url: "/api/entry?url=/v1/verify",
+  });
+  req.body = {
+    task: "Audit 3 items in report",
+    worker: { id: "w_vercel", name: "Vercel Worker" },
+    workerOutput: "1. Item A\n2. Item B\n3. Item C",
+  };
+
+  await handler(req, res);
+
+  const result = getResult();
+  assert.equal(result.status, 201);
+  assert.ok(result.body.id);
+  assert.equal(result.body.verdict.status, "VERIFIED");
+});
