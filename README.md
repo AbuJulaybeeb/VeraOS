@@ -245,9 +245,24 @@ See [`docs/API_REFERENCE.md`](./docs/API_REFERENCE.md) for complete endpoint sch
 
 ## 8. Contributor Backlog & Drips Wave Program
 
-VeraOS maintains a categorized open-source backlog mapped to the official 
+**VeraOS participates in the [Drips Network Stellar Wave Program](https://www.drips.network/wave/stellar)** — contributors earn rewards for merged PRs!
+
+### Open Contribution Opportunities
+
+Browse open issues tagged with `wave-task` or review the structured backlog:
 - **Technical Roadmap**: Detailed milestone specifications in [`docs/CONTRIBUTOR_ROADMAP.md`](./docs/CONTRIBUTOR_ROADMAP.md).
+- **Issue Templates**: Pre-scoped Wave tasks in [`.github/ISSUES/`](.github/ISSUES/)
 - **Contributing Guide**: Review branch strategy (`main`/`dev`) and PR standards in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+### Complexity Tiers
+
+| Tier | Drips Points | Description |
+| :--- | :--- | :--- |
+| **Trivial** | **100 Points** | Export utilities, UI polish, documentation |
+| **Medium** | **150 Points** | Core features, API routes, Telegram webhooks |
+| **High** | **200 Points** | Soroban contracts, cryptography, consensus engines |
+
+All contributions matter — documentation, tests, code reviews, and feature development qualify for rewards.
 
 ---
 
@@ -262,10 +277,26 @@ VeraOS maintains a categorized open-source backlog mapped to the official
 
 ---
 
-## 10. Security & Governance
+## 10. Maintainers
+
+| Name | Role | GitHub | Telegram |
+| :--- | :--- | :--- | :--- |
+| **K-Deejah** | Lead Developer | [@k-deejah](https://github.com/k-deejah) | [@kdeejah](https://t.me/kdeejah) |
+
+**Community**: Join the contributor community on Telegram: [@VeraOSBot](https://t.me/VeraOS_Layer_bot)
+
+### Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=Vera-Protocal/VeraOS)](https://github.com/Vera-Protocal/VeraOS/graphs/contributors)
+
+Made with [contrib.rocks](https://contrib.rocks).
+
+---
+
+## 11. Security & Governance
 
 - **Security Policy**: See [`SECURITY.md`](./SECURITY.md) for vulnerability disclosure and reporting SLAs.
 - **Contributing**: See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for development workflows and PR templates.
 - **License**: Released under the [MIT License](./LICENSE).
-- **Maintainers**: Maintained by [@k-deejah](https://github.com/k-deejah) and the VeraOS Open Source Contributors.
+- **Code of Conduct**: This project follows the [Contributor Covenant Code of Conduct](https://www.contributor-covenant.org/).
 
