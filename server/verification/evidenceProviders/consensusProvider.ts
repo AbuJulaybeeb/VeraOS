@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { TransactionBuilder, Networks } from "@stellar/stellar-sdk";
-import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.ts";
-import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.ts";
+import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.js";
+import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.js";
 
 export type IEvidenceProvider = EvidenceProvider;
 

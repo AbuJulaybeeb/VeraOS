@@ -26,3 +26,5 @@ VeraOS_Emergency_MVP_Backend_and_Product_Rescue_Specification.docx
 *.njsproj
 *.sln
 *.sw?
+.vercel
+.env*

@@ -6,8 +6,8 @@ try {
 
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
-import { handleApiRequest } from './server/api/routes.ts'
-import { veraTelegramBot } from './server/telegram/bot.ts'
+import { handleApiRequest } from './server/api/routes.js'
+import { veraTelegramBot } from './server/telegram/bot.js'
 
 import dns from 'node:dns'
 try {

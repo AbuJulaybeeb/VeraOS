@@ -1,8 +1,8 @@
-import { VeraDatabase, D1Database, StoredVerification } from "./db/database.ts";
-import { InviteService } from "./auth/inviteService.ts";
-import { GeminiClient } from "./ai/geminiClient.ts";
-import { stellarWalletService } from "./stellar/walletService.ts";
-import { AuthService } from "./auth/authService.ts";
+import { VeraDatabase, D1Database, StoredVerification } from "./db/database.js";
+import { InviteService } from "./auth/inviteService.js";
+import { GeminiClient } from "./ai/geminiClient.js";
+import { stellarWalletService } from "./stellar/walletService.js";
+import { AuthService } from "./auth/authService.js";
 
 interface Env {
   STATIC_ASSETS?: {

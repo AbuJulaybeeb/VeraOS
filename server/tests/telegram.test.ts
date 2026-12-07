@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createServer, type Server } from "node:http";
-import { handleApiRequest } from "../api/routes.ts";
-import { VeraTelegramBot, type TelegramUpdate } from "../telegram/bot.ts";
-import { defaultRepository } from "../storage/memoryRepository.ts";
-import { defaultVeraDb } from "../db/database.ts";
+import { handleApiRequest } from "../api/routes.js";
+import { VeraTelegramBot, type TelegramUpdate } from "../telegram/bot.js";
+import { defaultRepository } from "../storage/memoryRepository.js";
+import { defaultVeraDb } from "../db/database.js";
 
 // Real Stellar Testnet transaction hashes
 const RECIPIENT_ADDRESS = "GCEYAUYCI3WTE5GOD7CDLRJQPATQCLHMXY4Q3CEQ64RP5SVDWPFF5L2L";

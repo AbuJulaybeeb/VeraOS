@@ -2,8 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { EventEmitter } from "node:events";
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { handleApiRequest } from "../api/routes.ts";
-import { veraTelegramBot } from "../telegram/bot.ts";
+import { handleApiRequest } from "../api/routes.js";
+import { veraTelegramBot } from "../telegram/bot.js";
 
 function createMockReqRes(options: {
   method: string;

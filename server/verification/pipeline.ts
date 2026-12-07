@@ -5,13 +5,13 @@ import type {
   WorkerClaim,
   Verdict,
   RemediationPacket,
-} from "../types/domain.ts";
-import { requirementExtractor } from "./requirementExtractor.ts";
-import { claimExtractor } from "./claimExtractor.ts";
-import { checkEngine } from "./checkEngine.ts";
-import { verdictEngine } from "./verdictEngine.ts";
-import { remediationEngine } from "./remediationEngine.ts";
-import type { VerificationContext } from "./evidenceProviders/provider.ts";
+} from "../types/domain.js";
+import { requirementExtractor } from "./requirementExtractor.js";
+import { claimExtractor } from "./claimExtractor.js";
+import { checkEngine } from "./checkEngine.js";
+import { verdictEngine } from "./verdictEngine.js";
+import { remediationEngine } from "./remediationEngine.js";
+import type { VerificationContext } from "./evidenceProviders/provider.js";
 
 
 

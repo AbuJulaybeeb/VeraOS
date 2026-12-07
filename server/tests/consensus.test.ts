@@ -4,9 +4,9 @@ import {
   ConsensusProvider,
   computeEnvelopeXdrHash,
   parseConsensusNodes,
-} from "../verification/evidenceProviders/consensusProvider.ts";
-import { CheckEngine } from "../verification/checkEngine.ts";
-import type { Requirement, WorkerClaim } from "../types/domain.ts";
+} from "../verification/evidenceProviders/consensusProvider.js";
+import { CheckEngine } from "../verification/checkEngine.js";
+import type { Requirement, WorkerClaim } from "../types/domain.js";
 
 const SAMPLE_TX_HASH = "62256096f306726197208231b00e422628b0bb83e104dabed9a74da5186afbaf";
 const SAMPLE_ENVELOPE_XDR = "AAAAAgAAAABiJWCW8wZyYZcggjGwDkImKLC7g+EE2r7Zp02lGG+68wAAAGQAD3C6AAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAQAAAADK8A==";

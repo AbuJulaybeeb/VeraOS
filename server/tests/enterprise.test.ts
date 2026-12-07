@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { VeraDatabase } from "../db/database.ts";
-import { InviteService } from "../auth/inviteService.ts";
-import { GeminiClient } from "../ai/geminiClient.ts";
-import { stellarWalletService } from "../stellar/walletService.ts";
+import { VeraDatabase } from "../db/database.js";
+import { InviteService } from "../auth/inviteService.js";
+import { GeminiClient } from "../ai/geminiClient.js";
+import { stellarWalletService } from "../stellar/walletService.js";
 
 test("VeraDatabase (Fallback Mode): In-memory seed codes and user lifecycle", async () => {
   const db = new VeraDatabase(); // In-memory mode

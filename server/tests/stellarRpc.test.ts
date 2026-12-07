@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { VerificationPipeline } from "../verification/pipeline.ts";
-import { stellarRpcProvider } from "../verification/evidenceProviders/stellarRpcProvider.ts";
+import { VerificationPipeline } from "../verification/pipeline.js";
+import { stellarRpcProvider } from "../verification/evidenceProviders/stellarRpcProvider.js";
 
 const pipeline = new VerificationPipeline();
 

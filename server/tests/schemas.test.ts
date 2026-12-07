@@ -6,7 +6,7 @@ import {
   ResubmitRequestSchema,
   TelegramUpdateSchema,
   normalizeVerificationRequest,
-} from "../types/schemas.ts";
+} from "../types/schemas.js";
 
 test("Schemas: VerificationRequestSchema validates standard request format", () => {
   const valid = {

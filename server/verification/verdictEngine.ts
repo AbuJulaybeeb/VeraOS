@@ -1,4 +1,4 @@
-import type { VerificationCheck, Verdict, VerdictStatus } from "../types/domain.ts";
+import type { VerificationCheck, Verdict, VerdictStatus } from "../types/domain.js";
 
 
 

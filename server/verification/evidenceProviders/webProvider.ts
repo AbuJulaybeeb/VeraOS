@@ -1,5 +1,5 @@
-import type { Requirement, WorkerClaim } from "../../types/domain.ts";
-import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.ts";
+import type { Requirement, WorkerClaim } from "../../types/domain.js";
+import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.js";
 
 
 /**

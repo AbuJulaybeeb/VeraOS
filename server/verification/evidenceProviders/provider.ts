@@ -1,4 +1,4 @@
-import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.ts";
+import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.js";
 
 
 

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { verificationPipeline } from "../verification/pipeline.ts";
-import { requirementExtractor } from "../verification/requirementExtractor.ts";
-import { claimExtractor } from "../verification/claimExtractor.ts";
+import { verificationPipeline } from "../verification/pipeline.js";
+import { requirementExtractor } from "../verification/requirementExtractor.js";
+import { claimExtractor } from "../verification/claimExtractor.js";
 
 test("Trading Agent: RequirementExtractor parses swap, slippage, and price limit invariants", () => {
   const prompt = "Swap 50 USDC for XLM on Soroswap with slippage <= 1% when XLM price < $0.12";

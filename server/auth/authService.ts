@@ -4,8 +4,8 @@
  * 100% compatible with Cloudflare Workers, Node.js, and edge runtimes.
  */
 
-import { VeraDatabase, type StoredUser, defaultVeraDb } from "../db/database.ts";
-import { stellarWalletService } from "../stellar/walletService.ts";
+import { VeraDatabase, type StoredUser, defaultVeraDb } from "../db/database.js";
+import { stellarWalletService } from "../stellar/walletService.js";
 
 export class AuthService {
   private db: VeraDatabase;

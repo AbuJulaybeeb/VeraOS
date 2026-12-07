@@ -3,7 +3,7 @@ import type {
   VerificationCheck,
   RemediationPacket,
   RemediationDirective,
-} from "../types/domain.ts";
+} from "../types/domain.js";
 
 
 

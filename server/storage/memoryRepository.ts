@@ -1,5 +1,5 @@
-import type { VerificationRecord } from "../types/domain.ts";
-import type { VerificationRepository } from "./repository.ts";
+import type { VerificationRecord } from "../types/domain.js";
+import type { VerificationRepository } from "./repository.js";
 
 
 

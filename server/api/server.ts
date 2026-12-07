@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
-import { handleApiRequest } from "./routes.ts";
-import { veraTelegramBot } from "../telegram/bot.ts";
+import { handleApiRequest } from "./routes.js";
+import { veraTelegramBot } from "../telegram/bot.js";
 
 try {
   process.loadEnvFile?.();

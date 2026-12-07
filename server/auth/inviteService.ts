@@ -3,7 +3,7 @@
  * Protects Telegram bot and API from unauthorized public usage.
  */
 
-import { defaultVeraDb, VeraDatabase, type InvitedUser } from "../db/database.ts";
+import { defaultVeraDb, VeraDatabase, type InvitedUser } from "../db/database.js";
 
 export class InviteService {
   private db: VeraDatabase;

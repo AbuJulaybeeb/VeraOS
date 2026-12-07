@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { VeraDatabase } from "../db/database.ts";
-import { AuthService } from "../auth/authService.ts";
+import { VeraDatabase } from "../db/database.js";
+import { AuthService } from "../auth/authService.js";
 
 test("Google Auth & Access Control: Owner login gets admin status and owner role", async () => {
   const db = new VeraDatabase();

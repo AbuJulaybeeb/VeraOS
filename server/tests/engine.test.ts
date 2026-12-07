@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { verificationPipeline } from "../verification/pipeline.ts";
-import { requirementExtractor } from "../verification/requirementExtractor.ts";
-import { claimExtractor } from "../verification/claimExtractor.ts";
-import { checkEngine } from "../verification/checkEngine.ts";
-import { verdictEngine } from "../verification/verdictEngine.ts";
-import { remediationEngine } from "../verification/remediationEngine.ts";
+import { verificationPipeline } from "../verification/pipeline.js";
+import { requirementExtractor } from "../verification/requirementExtractor.js";
+import { claimExtractor } from "../verification/claimExtractor.js";
+import { checkEngine } from "../verification/checkEngine.js";
+import { verdictEngine } from "../verification/verdictEngine.js";
+import { remediationEngine } from "../verification/remediationEngine.js";
 
 
 test("Test 1 — Basic successful structure: Task requires 3 items, worker provides 3 items", async () => {

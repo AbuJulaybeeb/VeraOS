@@ -1,9 +1,9 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
 import dns from "node:dns";
-import { TelegramUpdateSchema } from "../types/schemas.ts";
-import type { VerificationRecord } from "../types/domain.ts";
-import { aiService } from "../ai/aiService.ts";
-import { inviteService, InviteService } from "../auth/inviteService.ts";
+import { TelegramUpdateSchema } from "../types/schemas.js";
+import type { VerificationRecord } from "../types/domain.js";
+import { aiService } from "../ai/aiService.js";
+import { inviteService, InviteService } from "../auth/inviteService.js";
 
 try {
   dns?.setDefaultResultOrder?.("ipv4first");

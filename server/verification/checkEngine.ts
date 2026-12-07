@@ -3,15 +3,15 @@ import type {
   WorkerClaim,
   VerificationCheck,
   Evidence,
-} from "../types/domain.ts";
-import type { VerificationContext } from "./evidenceProviders/provider.ts";
-import { deterministicProvider } from "./evidenceProviders/deterministicProvider.ts";
-import { workerOutputProvider } from "./evidenceProviders/workerOutputProvider.ts";
+} from "../types/domain.js";
+import type { VerificationContext } from "./evidenceProviders/provider.js";
+import { deterministicProvider } from "./evidenceProviders/deterministicProvider.js";
+import { workerOutputProvider } from "./evidenceProviders/workerOutputProvider.js";
 import {
   ConsensusProvider,
   consensusProvider as defaultConsensusProvider,
   type ConsensusEvidenceResult,
-} from "./evidenceProviders/consensusProvider.ts";
+} from "./evidenceProviders/consensusProvider.js";
 
 export interface CheckEngineResult {
   requirements: Requirement[];

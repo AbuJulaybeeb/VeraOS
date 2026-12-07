@@ -1,8 +1,8 @@
-import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.ts";
-import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.ts";
-import { stellarRpcProvider } from "./stellarRpcProvider.ts";
-import { webProvider } from "./webProvider.ts";
-import { logEvidenceProvider } from "./logEvidenceProvider.ts";
+import type { Requirement, WorkerClaim, Evidence, CheckStatus } from "../../types/domain.js";
+import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.js";
+import { stellarRpcProvider } from "./stellarRpcProvider.js";
+import { webProvider } from "./webProvider.js";
+import { logEvidenceProvider } from "./logEvidenceProvider.js";
 
 export class DeterministicProvider implements EvidenceProvider {
   name = "DeterministicProvider";

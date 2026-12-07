@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { verificationPipeline } from "../verification/pipeline.ts";
-import { requirementExtractor } from "../verification/requirementExtractor.ts";
-import { claimExtractor } from "../verification/claimExtractor.ts";
-import { logEvidenceProvider } from "../verification/evidenceProviders/logEvidenceProvider.ts";
+import { verificationPipeline } from "../verification/pipeline.js";
+import { requirementExtractor } from "../verification/requirementExtractor.js";
+import { claimExtractor } from "../verification/claimExtractor.js";
+import { logEvidenceProvider } from "../verification/evidenceProviders/logEvidenceProvider.js";
 
 test("Log Audit Agent: RequirementExtractor parses payment log volume, failed charges, and duplicate invariants", () => {
   const prompt = "Reconcile payment logs for batch_2026_09_22: verify total volume of $12,450, failed charges <= 2, and 0 duplicate payout IDs.";

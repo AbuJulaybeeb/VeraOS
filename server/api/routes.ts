@@ -1,18 +1,18 @@
 import { IncomingMessage, ServerResponse } from "node:http";
 import fs from "node:fs";
 import path from "node:path";
-import { verificationPipeline } from "../verification/pipeline.ts";
-import { defaultRepository } from "../storage/memoryRepository.ts";
-import { veraTelegramBot } from "../telegram/bot.ts";
-import type { VerificationRecord } from "../types/domain.ts";
+import { verificationPipeline } from "../verification/pipeline.js";
+import { defaultRepository } from "../storage/memoryRepository.js";
+import { veraTelegramBot } from "../telegram/bot.js";
+import type { VerificationRecord } from "../types/domain.js";
 import {
   VerificationRequestSchema,
   CorrectRequestSchema,
   ResubmitRequestSchema,
   normalizeVerificationRequest,
-} from "../types/schemas.ts";
-import { defaultVeraDb } from "../db/database.ts";
-import { AuthService } from "../auth/authService.ts";
+} from "../types/schemas.js";
+import { defaultVeraDb } from "../db/database.js";
+import { AuthService } from "../auth/authService.js";
 
 try {
   process.loadEnvFile?.();

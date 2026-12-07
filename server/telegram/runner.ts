@@ -1,5 +1,5 @@
 import dns from "node:dns";
-import { veraTelegramBot } from "./bot.ts";
+import { veraTelegramBot } from "./bot.js";
 
 try {
   dns?.setDefaultResultOrder?.("ipv4first");

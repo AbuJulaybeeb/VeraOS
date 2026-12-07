@@ -1,10 +1,10 @@
 ﻿import test from "node:test";
 import assert from "node:assert/strict";
-import { verificationPipeline } from "../verification/pipeline.ts";
-import { requirementExtractor } from "../verification/requirementExtractor.ts";
-import { claimExtractor } from "../verification/claimExtractor.ts";
-import { stellarProvider } from "../verification/evidenceProviders/stellarProvider.ts";
-import { defaultRepository } from "../storage/memoryRepository.ts";
+import { verificationPipeline } from "../verification/pipeline.js";
+import { requirementExtractor } from "../verification/requirementExtractor.js";
+import { claimExtractor } from "../verification/claimExtractor.js";
+import { stellarProvider } from "../verification/evidenceProviders/stellarProvider.js";
+import { defaultRepository } from "../storage/memoryRepository.js";
 
 test("Stellar Suite 1: Requirement & Worker Claim Extraction on Stellar", async () => {
   const task =

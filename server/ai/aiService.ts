@@ -1,4 +1,4 @@
-import type { VerificationRecord } from "../types/domain.ts";
+import type { VerificationRecord } from "../types/domain.js";
 
 export interface ParsedVerificationPrompt {
   isVerification: boolean;

@@ -1,6 +1,6 @@
 import { TransactionBuilder, Networks, type Operation } from "@stellar/stellar-sdk";
-import type { Requirement, WorkerClaim, Evidence } from "../../types/domain.ts";
-import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.ts";
+import type { Requirement, WorkerClaim, Evidence } from "../../types/domain.js";
+import type { EvidenceProvider, EvidenceResult, VerificationContext } from "./provider.js";
 
 export interface StellarRpcTransactionData {
   hash: string;

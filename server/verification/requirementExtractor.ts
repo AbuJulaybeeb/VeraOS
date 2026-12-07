@@ -1,4 +1,4 @@
-import type { Requirement } from "../types/domain.ts";
+import type { Requirement } from "../types/domain.js";
 
 
 
