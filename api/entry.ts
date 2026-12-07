@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { handleApiRequest } from "../server/api/routes.ts";
+import { handleApiRequest } from "../server/api/routes.js";
 
 function resolveTargetUrl(req: IncomingMessage): string {
   // 1. If x-matched-path header exists (Vercel edge proxy provides this)
