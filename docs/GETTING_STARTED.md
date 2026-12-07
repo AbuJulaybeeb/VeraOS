@@ -276,7 +276,7 @@ See [`docs/CONTRIBUTOR_ROADMAP.md`](./CONTRIBUTOR_ROADMAP.md) for planned featur
 
 ### Is VeraOS production-ready?
 
-**Testnet: Yes.** VeraOS has been thoroughly tested on Stellar Testnet with 84+ passing tests and live deployment at `https://vera-os.vercel.app`.
+**Testnet: Yes.** VeraOS has been thoroughly tested on Stellar Testnet with 84+ passing tests and live deployment at `https://vera-os-nine.vercel.app`.
 
 **Mainnet: Proceed with caution.** While the core verification logic is stable, we recommend:
 1. Extensive testing on Testnet first

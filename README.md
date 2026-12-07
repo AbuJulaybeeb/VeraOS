@@ -133,10 +133,10 @@ for (const op of tx.operations) {
 
 | Environment | Service / URL | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **Production Web Dashboard** | [`https://vera-os.vercel.app`](https://vera-os.vercel.app) | Live | Operator dashboard, verification explorer, evidence graphs |
+| **Production Web Dashboard** | [`https://vera-os-nine.vercel.app`](https://vera-os-nine.vercel.app) | Live | Operator dashboard, verification explorer, evidence graphs |
 | **Telegram Bot** | [`@VeraOS_Layer_bot`](https://t.me/VeraOS_Layer_bot) | Live | Conversational operator interface & command runner |
 | **1-Click Permanent Invite** | [Join Telegram Bot](https://t.me/VeraOS_Layer_bot?start=invite_VERA-OFFICIAL) | Live | Instant operator onboarding with preloaded testnet credentials |
-| **Health API** | `https://vera-os.vercel.app/health` | Live | Operational health check endpoint |
+| **Health API** | `https://vera-os-nine.vercel.app/health` | Live | Operational health check endpoint |
 | **Local Dashboard** | `http://localhost:5173` | Local | Vite development server |
 | **Local Standalone API** | `http://localhost:3001` | Local | Standalone Node.js Express API runner |
 | **Stellar Soroban RPC** | `https://soroban-testnet.stellar.org` | Primary | Authoritative JSON-RPC 2.0 transaction ledger |

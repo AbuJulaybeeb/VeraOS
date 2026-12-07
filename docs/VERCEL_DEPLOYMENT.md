@@ -61,7 +61,7 @@ Under **Environment Variables**, add the following keys:
 | `NODE_VERSION` | `20` | LTS Node runtime |
 
 ### Step 5: Click "Deploy"
-Click **Deploy**. Vercel will build and assign your live production URL (e.g., `https://vera-os.vercel.app`).
+Click **Deploy**. Vercel will build and assign your live production URL (e.g., `https://vera-os-nine.vercel.app`).
 
 ---
 
@@ -70,7 +70,7 @@ Click **Deploy**. Vercel will build and assign your live production URL (e.g., `
 After deployment finishes, point your Telegram Bot to your new Vercel domain:
 
 ### Option A: Using Web Browser
-Replace `YOUR_VERCEL_DOMAIN` with your actual Vercel domain (e.g., `vera-os.vercel.app`):
+Replace `YOUR_VERCEL_DOMAIN` with your actual Vercel domain (e.g., `vera-os-nine.vercel.app`):
 ```
 https://api.telegram.org/bot8989264156:AAGOcGNgV83w3rt5jIMpq-kErxdCHAK-P2c/setWebhook?url=https://YOUR_VERCEL_DOMAIN/telegram/webhook&drop_pending_updates=true
 ```

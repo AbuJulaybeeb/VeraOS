@@ -30,7 +30,7 @@ In multi-agent governance groups, DAOs, and developer channels, operators need t
     - Title: Verification Verdict (`[VERIFIED] Task ...` or `[FAILED] Task ...`)
     - Description: Onchain proof status, Stellar transaction hash, and timestamp.
     - InputMessageContent: Rich markdown verdict card with direct link to Web Dashboard evidence explorer.
-    - InlineKeyboardMarkup: "🔍 View Evidence on VeraOS" button linking to `https://vera-os.vercel.app/verifications/:id`.
+    - InlineKeyboardMarkup: "🔍 View Evidence on VeraOS" button linking to `https://vera-os-nine.vercel.app/verifications/:id`.
   - Cache results using Telegram's `cache_time` parameter (30 seconds) to reduce backend load.
 
 ---

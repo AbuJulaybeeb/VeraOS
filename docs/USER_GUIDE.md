@@ -534,7 +534,7 @@ https://platform-veraos.vercel.app/verify/V-XXXX
 
 ## Support & Resources
 
-- **Dashboard Access**: [https://vera-os.vercel.app](https://vera-os.vercel.app)
+- **Dashboard Access**: [https://vera-os-nine.vercel.app](https://vera-os-nine.vercel.app)
 - **API Documentation**: [`docs/API_REFERENCE.md`](./API_REFERENCE.md)
 - **Telegram Bot**: [@VeraOS_Layer_bot](https://t.me/VeraOS_Layer_bot)
 - **GitHub Issues**: [Report bugs or request features](https://github.com/Vera-Protocal/VeraOS/issues)

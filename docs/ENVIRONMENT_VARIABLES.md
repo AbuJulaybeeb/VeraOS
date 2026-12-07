@@ -87,7 +87,7 @@ Base URL for the VeraOS API. Used by frontend to make verification requests.
 VITE_API_URL=http://localhost:5173
 
 # Production (Vercel)
-VITE_API_URL=https://vera-os.vercel.app
+VITE_API_URL=https://vera-os-nine.vercel.app
 
 # Production (Custom Domain)
 VITE_API_URL=https://verify.yourdomain.com
@@ -269,7 +269,7 @@ Public URL where Telegram sends updates.
 
 ```bash
 # Production
-TELEGRAM_WEBHOOK_URL=https://vera-os.vercel.app/telegram/webhook
+TELEGRAM_WEBHOOK_URL=https://vera-os-nine.vercel.app/telegram/webhook
 
 # Custom domain
 TELEGRAM_WEBHOOK_URL=https://api.yourdomain.com/v1/telegram/webhook
@@ -300,7 +300,7 @@ API URL the Telegram bot calls for verifications.
 VERAOS_API_URL=http://localhost:5173
 
 # Production (bot calling deployed API)
-VERAOS_API_URL=https://vera-os.vercel.app
+VERAOS_API_URL=https://vera-os-nine.vercel.app
 ```
 
 **Note**: This is different from `VITE_API_URL`:
@@ -484,10 +484,10 @@ CORS allowed origins for API requests.
 ALLOWED_ORIGINS=http://localhost:5173
 
 # Production (single domain)
-ALLOWED_ORIGINS=https://vera-os.vercel.app
+ALLOWED_ORIGINS=https://vera-os-nine.vercel.app
 
 # Production (multiple domains)
-ALLOWED_ORIGINS=https://vera-os.vercel.app,https://verify.yourdomain.com,https://app.yourdomain.com
+ALLOWED_ORIGINS=https://vera-os-nine.vercel.app,https://verify.yourdomain.com,https://app.yourdomain.com
 ```
 
 **Important**:
@@ -532,19 +532,19 @@ VITE_STELLAR_RPC_URL=https://soroban-testnet.stellar.org
 VITE_STELLAR_HORIZON_URL=https://horizon-testnet.stellar.org
 
 # API
-VITE_API_URL=https://vera-os.vercel.app
+VITE_API_URL=https://vera-os-nine.vercel.app
 
 # Telegram Bot
 TELEGRAM_BOT_TOKEN=1234567890:ABCdefGHI...
 TELEGRAM_WEBHOOK_SECRET=your_webhook_secret_here
-TELEGRAM_WEBHOOK_URL=https://vera-os.vercel.app/telegram/webhook
+TELEGRAM_WEBHOOK_URL=https://vera-os-nine.vercel.app/telegram/webhook
 
 # Database
 DATABASE_URL=postgresql://user:pwd@host:5432/veraos
 
 # Security
 SESSION_SECRET=your_session_secret_here
-ALLOWED_ORIGINS=https://vera-os.vercel.app
+ALLOWED_ORIGINS=https://vera-os-nine.vercel.app
 
 # Google OAuth (Optional)
 GOOGLE_CLIENT_ID=123456789-abc.apps.googleusercontent.com
