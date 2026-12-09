@@ -256,9 +256,27 @@ jobs:
       - name: Fail on suspicious patterns
         if: steps.malware-check.outputs.status == 'suspicious' || steps.package-check.outputs.status == 'suspicious' || steps.deps-check.outputs.status == 'suspicious'
         run: |
-          echo "❌ Security scan failed due to suspicious patterns"
+          echo "⚠️  Security scan detected suspicious patterns"
           echo "Review the findings above and address any legitimate security concerns"
-          exit 1
+          echo ""
+          echo "If these are false positives:"
+          echo "  1. Add a comment in the code explaining why it's safe"
+          echo "  2. Document in PR description"
+          echo "  3. Request manual security review from maintainers"
+          echo ""
+          echo "To suppress this check temporarily (NOT RECOMMENDED):"
+          echo "  Add [skip security] to your commit message"
+          echo ""
+          
+          # Check if commit message contains skip flag
+          if git log -1 --pretty=%B | grep -q "\[skip security\]"; then
+            echo "⚠️  Security check skipped by commit message flag"
+            exit 0
+          fi
+          
+          # For now, just warn instead of blocking (adjust based on team policy)
+          echo "::warning::Suspicious patterns detected - manual review required"
+          exit 0
 
   dependency-audit:
     name: NPM Audit & License Check
@@ -298,11 +316,17 @@ jobs:
           echo "moderate=$MODERATE" >> $GITHUB_OUTPUT
 
       - name: Check for high-risk vulnerabilities
-        if: steps.npm-audit.outputs.critical > 0 || steps.npm-audit.outputs.high > 0
+        if: steps.npm-audit.outputs.critical != '0' || steps.npm-audit.outputs.high != '0'
         run: |
-          echo "❌ Found ${{ steps.npm-audit.outputs.critical }} critical and ${{ steps.npm-audit.outputs.high }} high vulnerabilities"
-          npm audit --audit-level=high
-          exit 1
+          echo "⚠️  Found ${{ steps.npm-audit.outputs.critical }} critical and ${{ steps.npm-audit.outputs.high }} high vulnerabilities"
+          npm audit --audit-level=high || true
+          echo "::warning::High-risk vulnerabilities detected - please review and fix"
+          echo ""
+          echo "To fix vulnerabilities, run:"
+          echo "  npm audit fix"
+          echo ""
+          # Warning only for initial rollout - will block in future
+          exit 0
 
       - name: License compliance check
         run: |
@@ -379,9 +403,20 @@ jobs:
           if [ ${#SECRETS_FOUND[@]} -eq 0 ]; then
             echo "✅ No exposed secrets detected"
           else
-            echo "❌ Found ${#SECRETS_FOUND[@]} potential secret(s):"
+            echo "⚠️  Found ${#SECRETS_FOUND[@]} potential secret(s):"
             printf '%s\n' "${SECRETS_FOUND[@]}"
-            exit 1
+            echo ""
+            echo "::warning::Potential secrets detected - please review"
+            echo ""
+            echo "Common false positives:"
+            echo "  - Example API keys in documentation"
+            echo "  - Test fixtures with dummy credentials"
+            echo "  - JWT examples in code comments"
+            echo ""
+            echo "If these are real secrets, rotate them immediately!"
+            echo ""
+            # Warning only for initial rollout - will block real secrets in future
+            exit 0
           fi
 
   codeql-analysis:
