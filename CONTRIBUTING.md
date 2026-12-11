@@ -9,14 +9,14 @@ VeraOS is an open-source verification platform for autonomous agents and financi
 ## 1. Development Setup
 
 ### Prerequisites
-- **Node.js**: v20.x or higher (v22+ recommended)
+- **Node.js**: v22.x or higher
 - **npm**: v10.x or higher
 - **Git**
 
 ### Clone & Install
 ```bash
 # Clone repository
-git clone https://github.com/k-deejah/VeraOS.git
+git clone https://github.com/Vera-Protocal/VeraOS.git
 cd VeraOS
 
 # Install dependencies
@@ -177,7 +177,8 @@ Before opening a Pull Request, confirm that:
 5. **No Regressions**: No existing tests are broken or skipped.
 
 ### Code Review & Merging Policy
-- **Automated CI**: GitHub Actions runs the `validate` workflow across Node 20.x and 22.x on push and PR. All matrix runs must pass green.
+- **Automated CI & Security**: GitHub Actions runs `validate` (`oxlint`, `tsc -b`, `npm test`, `npm run build`), `CodeQL`, and `Security, Malware & Supply-Chain Scan` (`--ignore-scripts`, lockfile integrity, `npm audit`, TruffleHog secret scanning). All checks must pass green.
+- **Git Hygiene**: Never force-push to `main` or `dev`, never commit `.env` files, Stellar `S...` secret seeds, or unverified binary blobs, and keep PRs tightly scoped to one issue.
 - **Maintainer Approval**: At least one maintainer review from `@k-deejah` (or designated code owners) is required.
 - **Merge Strategy**: PRs are merged via **Squash and Merge** to maintain a clean, readable commit log on `dev`.
 

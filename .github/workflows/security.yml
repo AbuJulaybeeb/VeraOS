@@ -1,0 +1,86 @@
+name: Security, Malware & Supply-Chain Scan
+
+on:
+  push:
+    branches: [ main, dev ]
+  pull_request:
+    branches: [ main, dev ]
+  schedule:
+    - cron: '0 4 * * 1'
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  supply-chain-and-malware:
+    name: Supply-Chain & Dependency Audit
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: 'npm'
+
+      - name: Verify lockfile registry integrity (anti-hijack)
+        run: |
+          python3 - << 'EOF'
+          import json, sys
+          with open("package-lock.json", "r", encoding="utf-8") as f:
+              lock = json.load(f)
+          bad = []
+          for name, meta in lock.get("packages", {}).items():
+              resolved = meta.get("resolved")
+              if resolved and not resolved.startswith("https://registry.npmjs.org/"):
+                  bad.append((name, resolved))
+          if bad:
+              print("Disallowed non-npm-registry tarball URLs detected:", bad)
+              sys.exit(1)
+          print("All package-lock.json resolved URLs point to https://registry.npmjs.org/.")
+          EOF
+
+      - name: Install dependencies safely (--ignore-scripts)
+        run: npm ci --ignore-scripts
+
+      - name: Run npm audit (high & critical)
+        run: npm audit --audit-level=high
+
+      - name: Dependency Review (PRs)
+        if: github.event_name == 'pull_request'
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+
+  secret-and-key-scan:
+    name: Secret & Credential Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: TruffleHog Secret Scan
+        uses: trufflesecurity/trufflehog@main
+        with:
+          extra_args: --only-verified --fail
+
+      - name: Check for hardcoded Stellar secret seeds (S...)
+        run: |
+          if grep -rnE '\bS[A-Z2-7]{55}\b' src/ server/ api/ functions/ --exclude-dir=tests; then
+            echo "::error::Potential Stellar secret seed detected outside test fixtures!"
+            exit 1
+          fi
+          echo "No hardcoded Stellar secret seeds detected."
+

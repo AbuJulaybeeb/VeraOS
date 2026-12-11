@@ -83,7 +83,7 @@ GitHub's semantic code analysis engine scans for:
 If you discover a potential security vulnerability in VeraOS, please report it responsibly:
 
 - **Do NOT create a public GitHub issue** for undisclosed security vulnerabilities.
-- **GitHub Private Vulnerability Reporting**: Submit a private advisory via [GitHub Security Advisories](https://github.com/k-deejah/VeraOS/security/advisories/new).
+- **GitHub Private Vulnerability Reporting**: Submit a private advisory via [GitHub Security Advisories](https://github.com/Vera-Protocal/VeraOS/security/advisories/new).
 - **Direct Contact**: Email the security maintainers at `security@veraos.network` (or open a confidential inquiry with maintainers via GitHub).
 
 ### What to Include in Your Report:
